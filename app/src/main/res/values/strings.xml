@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LinguaApp</string>
+
+    <!-- Titles -->
+    <string name="title_home">Inicio</string>
+    <string name="title_flashcards">Tarjetas de Memoria</string>
+    <string name="title_listening">Ejercicios de Escucha</string>
+    <string name="title_repetition">Repetición Espaciada</string>
+    <string name="title_progress">Mi Progreso</string>
+    <string name="title_difficulty">Nivel de Dificultad</string>
+    <string name="title_stats">Estadísticas Semanales</string>
+
+    <!-- Main menu -->
+    <string name="main_subtitle">Aprende idiomas de forma inteligente</string>
+    <string name="btn_flashcards">Practicar Tarjetas</string>
+    <string name="btn_listening">Ejercicios de Escucha</string>
+    <string name="btn_repetition">Repetición Espaciada</string>
+    <string name="btn_progress">Ver mi Progreso</string>
+    <string name="btn_difficulty">Ajustar Dificultad</string>
+    <string name="btn_stats">Estadísticas</string>
+
+    <!-- Flashcards -->
+    <string name="flashcards_subtitle">Toca una tarjeta para ver la traducción</string>
+
+    <!-- Listening -->
+    <string name="listening_instructions">Escucha el audio y selecciona la traducción correcta</string>
+    <string name="play_audio">Reproducir audio</string>
+    <string name="check_answer">Comprobar respuesta</string>
+
+    <!-- Difficulty -->
+    <string name="difficulty_level">Selecciona tu nivel</string>
+    <string name="level_beginner">Principiante</string>
+    <string name="level_intermediate">Intermedio</string>
+    <string name="level_advanced">Avanzado</string>
+    <string name="words_per_day">Palabras nuevas por día</string>
+    <string name="save_settings">Guardar ajustes</string>
+
+    <!-- Menu navigation -->
+    <string name="menu_home">Inicio</string>
+    <string name="menu_flashcards">Tarjetas</string>
+    <string name="menu_listening">Escucha</string>
+    <string name="menu_repetition">Repetición</string>
+    <string name="menu_progress">Progreso</string>
+    <string name="menu_difficulty">Dificultad</string>
+    <string name="menu_stats">Estadísticas</string>
+</resources>
